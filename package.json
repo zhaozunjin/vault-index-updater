@@ -1,0 +1,37 @@
+{
+  "name": "vault-index-updater",
+  "version": "1.0.0",
+  "description": "Claude Code Skill: 扫描 Obsidian Vault 自动生成/增量更新 MOC 知识库索引",
+  "main": "SKILL.md",
+  "bin": {
+    "vault-index-updater": "./bin/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "bin/install.js",
+    "README.md"
+  ],
+  "keywords": [
+    "claude-code",
+    "skill",
+    "obsidian",
+    "vault",
+    "knowledge-base",
+    "index",
+    "markdown",
+    "moc"
+  ],
+  "author": "zhaozunjin",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhaozunjin/vault-index-updater.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zhaozunjin/vault-index-updater/issues"
+  },
+  "homepage": "https://github.com/zhaozunjin/vault-index-updater#readme",
+  "engines": {
+    "node": ">=16"
+  }
+}
